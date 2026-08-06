@@ -1,0 +1,6 @@
+*-restored/
+*-src.zip
+*.tar.gz
+*.tgz
+*.zip
+.DS_Store
